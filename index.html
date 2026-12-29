@@ -1816,7 +1816,7 @@ body{min-height:100dvh}
   .sales-page:not(#valueApp) .sideline {font-size:clamp(14px,1.9vw,18px)}
   .sales-list {grid-column:1/-1}
   .sales-page .sales-row {
-    grid-template-columns:8% 37% 5% 50%;min-height:clamp(68px,19.6dvh,100px);
+    grid-template-columns:8% 39.5% 5% 47.5%;min-height:clamp(68px,19.6dvh,100px);
     gap:0;padding:5px 0
   }
   .sales-row .mini-art {grid-row:1;width:87%;max-width:62px;align-self:center}
@@ -1824,7 +1824,7 @@ body{min-height:100dvh}
   .sales-row .toAnswer {display:block;width:57%;margin-left:12%}
   .sales-row .answer {grid-column:4;font-size:clamp(15px,1.97vw,19px);line-height:1.42;align-self:center}
   .sales-page .sales-row .answer p {text-wrap:balance}
-  .sales-page .sales-row .answer br {display:none}
+  .sales-page .sales-row .answer br {display:inline}
 
   #rsApp,#bizApp,#fillApp {border-radius:13px}
   #rsApp .rs-top,#fillApp .f-top,#bizApp .b-head {min-height:43px;gap:14px;padding:0 14px}
@@ -1956,6 +1956,8 @@ body{min-height:100dvh}
   #valueApp .e-foot span+span {padding-left:7px}
   #eModal,#rsModal,#fillModal,#modal {max-height:95dvh}
   @media (max-width:660px) {
+    body.readSales main.wrap {padding-block:3px}
+    .sales-page .sales-row .answer br {display:none}
     #rsApp .rs-sidehead>div {font-size:13px}
     #rsApp .rs-sidehead {margin-inline:6px}
     #rsDetail .rv-callout {padding-inline:6px}
